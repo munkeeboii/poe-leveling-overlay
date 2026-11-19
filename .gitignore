@@ -1,0 +1,7 @@
+# Personal files the overlay creates next to the exe: your settings, and your
+# progress and panel position. Each user gets their own on first start.
+poeLevelingOverlay/config.ini
+poeLevelingOverlay/state.ini
+
+# Left over when the exe is rebuilt while the overlay is running.
+*.old.exe

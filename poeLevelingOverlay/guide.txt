@@ -1,0 +1,208 @@
+# Path of Exile leveling route in short arrow form.
+# The route follows the guide at https://poe-leveling.com/ ; the wording here is our own.
+# One step per line. A line like [Act 3] starts a new act. Lines starting with # are ignored.
+# Colour markup: {zone:..} {boss:..} {quest:..} {wp:..} {tp:..} {trial:..} {optional:..}
+
+[Act 1]
+{zone:The Twilight Strand} → grab a weapon → kill {boss:Hillock} → town
+{zone:The Coast} → skip the monsters → tag {wp:Waypoint} → {zone:The Mud Flats}
+{zone:The Mud Flats} → collect 3 {quest:Glyphs} → {zone:The Submerged Passage}
+{zone:The Submerged Passage} → tag {wp:Waypoint} → {wp:Waypoint} to {zone:The Coast} → {zone:The Tidal Island}
+{zone:The Tidal Island} → kill {boss:Hailrake} → loot {quest:Medicine Chest} → {tp:Portal} to town
+Town → {wp:Waypoint} → {zone:The Submerged Passage}
+{zone:The Submerged Passage} → find the bridge or the long staircase
+Drop a {tp:Portal} there → carry on to {zone:The Ledge}
+{zone:The Ledge} → tag {wp:Waypoint} → town → back through your {tp:Portal}
+Right of the staircase → {zone:The Flooded Depths}
+{zone:The Flooded Depths} → kill {boss:The Deep Dweller} → logout
+{wp:Waypoint} → {zone:The Ledge} → {zone:The Climb}
+{zone:The Climb} → exit is on the 3-stalagmite side of the {wp:Waypoint} (no need to tag it) → {zone:The Lower Prison}
+{zone:The Lower Prison} → tag {wp:Waypoint} {optional:→ {trial:trial}} → {zone:The Upper Prison} → kill {boss:Brutus} → logout
+{wp:Waypoint} → {zone:Prisoner's Gate} → {zone:The Ship Graveyard} → find {zone:The Ship Graveyard Cave} → drop a {tp:Portal} outside
+Keep going → {zone:The Cavern of Wrath} → tag {wp:Waypoint} → town
+Town → your {tp:Portal} (stepping into {zone:The Cavern of Wrath} already finished that quest)
+{zone:The Ship Graveyard Cave} → grab the {quest:Allflame} → logout
+{wp:Waypoint} → {zone:The Ship Graveyard} → kill {boss:Fairgraves} → logout
+{wp:Waypoint} → {zone:The Cavern of Wrath} → kill {boss:Merveil} → Act 2
+
+[Act 2]
+{zone:The Southern Forest} → follow the road → town
+Town → north-east → {zone:The Old Fields} → drop a {tp:Portal} outside {zone:The Den} → {zone:The Crossroads}
+{zone:The Crossroads} → tag {wp:Waypoint} → town → your {tp:Portal} to {zone:The Den}
+{zone:The Den} → kill {boss:The Great White Beast} → logout
+Hand in {quest:The Great White Beast} → {wp:Waypoint} → {zone:The Crossroads} → north → {zone:The Chamber of Sins}
+{zone:The Chamber of Sins} → tag {wp:Waypoint} (it points toward the next level)
+{zone:The Chamber of Sins Level 2} {optional:→ {trial:trial}, usually north} → long hallway → kill {boss:Fidelitas} → take {quest:Baleful Gem} → logout
+Reward: a Herald, or Summon Skitterbots if none fits → check vendors {optional:→ {wp:Waypoint} → {zone:The Crossroads} → south → {zone:The Fellshrine Ruins}}
+{optional:{zone:The Crypt} (it loops round) → {trial:trial} → logout →} {zone:The Riverways} → Einhar: catch a red beast → {zone:The Western Forest}
+{zone:The Western Forest} → tag {wp:Waypoint} → Alira = same side of the road as the {wp:Waypoint}, {zone:The Weaver's Chambers} = other side
+{zone:The Weaver's Chambers} → kill {boss:The Weaver} → logout
+{wp:Waypoint} → {zone:The Crossroads} → north → {zone:The Broken Bridge} → follow the path (catch a red beast if you still need one)
+Kill {boss:Kraityn} → logout → {zone:The Riverways} → north along the path → {zone:The Wetlands}
+{zone:The Wetlands} → kill {boss:Oak} → {wp:Waypoint} just north → {wp:Waypoint} to {zone:The Western Forest} → help Alira
+Follow the road → kill {boss:Captain Arteri} → take {quest:Thaumetic Emblem} → logout
+{wp:Waypoint} to Act 1 → passive point reward + vendors → {wp:Waypoint} to Act 2 town → {zone:The Wetlands} → {zone:The Vaal Ruins}
+{zone:The Vaal Ruins} → {zone:The Northern Forest} → {zone:The Caverns} → tag {wp:Waypoint} → town
+{wp:Waypoint} → {zone:The Caverns} → {zone:The Ancient Pyramid} → kill {boss:Vaal Oversoul} {optional:(grab the crafting recipe)}
+Logout → vendors → {wp:Waypoint} → Act 3
+
+[Act 3]
+{zone:The City of Sarn} → north → rescue Clarissa → wait for her
+Town → {zone:The Slums} → {zone:The Crematorium} → tag {wp:Waypoint} → Menagerie: craft a unique
+{wp:Waypoint} → {zone:The Crematorium} {optional:→ {trial:trial}} → kill {boss:Piety} → loot {quest:Tolman's Bracelet} → logout
+Clarissa → {quest:Sewer Keys}
+Town → {zone:The Slums} → {zone:The Sewers}
+{zone:The Sewers} → tag {wp:Waypoint} → collect 3 {quest:Platinum Busts} → {zone:The Marketplace} {optional:→ {zone:The Catacombs} → {trial:trial} → logout}
+{wp:Waypoint} → {zone:The Marketplace} → {zone:The Battlefront} (usually opposite {zone:The Catacombs})
+{zone:The Battlefront} → tag {wp:Waypoint} → {quest:Ribbon Spool} is right beside it → {zone:The Docks} (level 23 or lower: {zone:The Solaris Temple} first)
+{zone:The Docks} → {quest:Thaumetic Sulphite} at the end of a pier → logout → hand in quests → vendors
+{wp:Waypoint} → {zone:The Battlefront} → north → {zone:The Solaris Temple} → tag {wp:Waypoint} → {zone:The Solaris Temple Level 2} → hand over the {quest:Ribbon Spool}
+{wp:Waypoint} → {zone:The Sewers} {optional:→ crafting recipe} → {zone:The Ebony Barracks}
+{zone:The Ebony Barracks} → kill {boss:General Gravicius} (he hits hard) → {zone:The Lunaris Temple}
+{zone:The Lunaris Temple} → leave Kole alone → tag {wp:Waypoint} → {zone:The Lunaris Temple Level 2}
+{zone:The Lunaris Temple Level 2} → cut corners wherever you can
+1 cart = right way, 2 carts = wrong way → keep moving past Tentacle Miscreations
+Kill {boss:Piety} {optional:→ crafting recipe} → logout
+Hand in quests → {wp:Waypoint} → {zone:The Ebony Barracks} → {zone:The Imperial Gardens}
+{zone:The Imperial Gardens} → tag {wp:Waypoint} → north → {zone:The Library} → tag {wp:Waypoint} → Loose Candle → {zone:The Archives}
+{zone:The Archives} → collect 4 {quest:Golden Pages} → logout → {wp:Waypoint} → {zone:The Library}
+{optional:{wp:Waypoint} → {zone:The Imperial Gardens} → {trial:trial} + crafting recipe →} {tp:Portal} to town → unlock the {zone:Aspirants' Plaza} {wp:Waypoint}
+{wp:Waypoint} → {zone:The Imperial Gardens} → {zone:The Sceptre of God} → {zone:The Upper Sceptre of God} → kill {boss:Dominus}
+{zone:The Upper Sceptre of God} → onward → {zone:The Aqueduct}
+
+[Act 4]
+{zone:The Aqueduct} → town → {zone:The Dried Lake}
+{zone:The Dried Lake} → kill {boss:Voll, Emperor of Purity} {optional:→ crafting recipe} → level 27-28 or lower? clear more → {tp:Portal}
+Town → {zone:The Mines} → {zone:The Mines Level 2} → free {quest:Deshret's Spirit} → {zone:The Crystal Veins}
+{zone:The Crystal Veins} → tag {wp:Waypoint} {optional:→ crafting recipe} → town: passive point → {wp:Waypoint} → {zone:Aspirants' Plaza}
+Run the Labyrinth → ascend → {wp:Waypoint} → {zone:The Crystal Veins}
+{zone:Daresso's Dream} → {zone:The Grand Arena} → tag {wp:Waypoint} → {wp:Waypoint} back to {zone:The Crystal Veins}
+{zone:Kaom's Dream} → {zone:Kaom's Stronghold} → kill {boss:King Kaom} → take {quest:The Eye of Fury} → {tp:Portal} → vendors
+{wp:Waypoint} → {zone:The Grand Arena} → kill {boss:Daresso, King of Swords} → {wp:Waypoint} → {zone:The Crystal Veins}
+Hand in quests → {zone:The Belly of the Beast} → {zone:The Belly of the Beast Level 2}
+{zone:The Belly of the Beast Level 2} → kill {boss:Piety} (stay out of the beam) → {zone:The Harvest}
+{zone:The Harvest} → tag {wp:Waypoint}
+Kill {boss:Doedre Darktongue} → {quest:Malachai's Lungs}
+Kill {boss:Maligaro, The Inquisitor} → {quest:Malachai's Heart}
+Kill {boss:Shavronne of Umbra} → {quest:Malachai's Entrails}
+Give all three to Piety → kill {boss:Malachai, The Nightmare} → {tp:Portal}
+Town → vendors (look for 4-links) → hand in quests → {zone:The Ascent}
+{zone:The Ascent} {optional:→ crafting recipe} → top → pull the lever by {quest:The Resonator}
+
+[Act 5]
+{zone:The Slave Pens} → kill {boss:Overseer Krow}
+Town → talk to Lani → free ring
+{zone:The Control Blocks} → pick up the {quest:Miasmeter} → kill {boss:Justicar Casticus} → {zone:Oriath Square}
+{zone:Oriath Square} → {zone:The Templar Courts} → tag {wp:Waypoint} → {zone:The Chamber of Innocence}
+Kill {boss:High Templar Avarius} → monster packs every phase → stay out of the beams
+Leave → {wp:Waypoint} to town → Bannon: jewel + flask (Silver is best)
+{wp:Waypoint} → {zone:The Chamber of Innocence} → {zone:The Torched Courts} → {zone:The Ruined Square}
+{zone:The Ruined Square} → tag {wp:Waypoint} → {zone:The Ossuary}
+{zone:The Ossuary} → take the {quest:Sign of Purity} {optional:→ crafting recipe} → {tp:Portal} → vendors
+{wp:Waypoint} → {zone:The Ruined Square} → south → {zone:The Reliquary}
+{zone:The Reliquary} → collect 3 {quest:Kitava's Torments} → search all 4 corners
+{tp:Portal} → town → hand in quest
+{wp:Waypoint} → {zone:The Ruined Square} → {zone:The Cathedral Rooftop} → kill {boss:Kitava, the Insatiable}
+
+[Act 6]
+{zone:The Twilight Strand} → clear it out → {tp:Portal} → town
+{zone:The Coast} → tag {wp:Waypoint} → skip the side quest → {zone:The Mud Flats}
+{zone:The Mud Flats} → kill {boss:The Dishonoured Queen} → take {quest:Eye of Conquest} → west → {zone:Karui Fortifications}
+{zone:Karui Fortifications} → {zone:The Karui Fortress} → kill {boss:Tukohama, Karui God of War} → back to {zone:Karui Fortifications}
+{zone:Karui Fortifications} → {zone:The Ridge} → {zone:The Lower Prison}
+{zone:The Lower Prison} → tag {wp:Waypoint} {optional:→ {trial:trial}} → {zone:Shavronne's Tower}
+{zone:Shavronne's Tower} → up every staircase → kill {boss:Shavronne the Returned} + {boss:Reassembled Brutus}
+Warden's Chambers {optional:→ crafting recipe} → {zone:Prisoner's Gate} → leave {boss:Abberath, the Cloven One} for later → follow the road → {zone:The Western Forest}
+{zone:The Western Forest} → tag {wp:Waypoint} → {zone:The Riverways}
+{zone:The Riverways} → tag {wp:Waypoint} → {zone:The Wetlands}
+{zone:The Wetlands} → {zone:The Spawning Ground} → kill {boss:Ryslatha, the Puppet Mistress}
+{tp:Portal} → town → vendors + stash your currency → hand in quests (4-link helmet)
+{wp:Waypoint} → {zone:The Riverways} → {zone:The Southern Forest} → tag {wp:Waypoint}
+{zone:The Southern Forest} → {zone:The Cavern of Anger} (ignore Betrayal) → {zone:The Beacon}
+{zone:The Beacon} → tag {wp:Waypoint} {optional:→ crafting recipe} → do the pillar event
+Hit the switch → light the beacon → run the opposite way → Weylam shows up straight away
+Weylam → {zone:The Brine King's Reef} → kill {boss:The Brine King} (low cold resistance? open a {tp:Portal} to dodge the lightning phase)
+
+[Act 7]
+{zone:The Broken Bridge} → find the {quest:Silver Locket} (flask reward) → {zone:The Crossroads} (catch beasts on the way)
+{zone:The Crossroads} → tag {wp:Waypoint} → town → Menagerie if a beast was worth it
+{wp:Waypoint} → {zone:The Crossroads} → {zone:The Fellshrine Ruins} → {zone:The Crypt}
+{zone:The Crypt} {optional:→ {trial:trial} + crafting recipe} → level 2 → the sarcophagus
+Take {quest:Maligaro's Map} → {tp:Portal} → town → hand in quests
+{wp:Waypoint} → {zone:The Crossroads} → {zone:The Chamber of Sins} {optional:→ crafting recipe} → place {quest:Maligaro's Map} → {zone:Maligaro's Sanctum}
+{zone:Maligaro's Sanctum} → kill {boss:Maligaro, the Artist} → take {quest:Black Venom} → {tp:Portal} out
+Hand in {quest:Black Venom} → receive {quest:Obsidian Key} → {zone:The Chamber of Sins Level 2}
+{zone:The Chamber of Sins Level 2} {optional:→ {trial:trial}} → {zone:The Den}
+{zone:The Den} → tag {wp:Waypoint} → {zone:The Ashen Fields}
+{zone:The Ashen Fields} → tag {wp:Waypoint} → {zone:The Fortress Encampment}
+{zone:The Fortress Encampment} → kill {boss:Greust, Lord of the Forest} → {zone:The Northern Forest} → {wp:Waypoint} → town → hand in quests
+{wp:Waypoint} to Act 6 {zone:Prisoner's Gate} → {zone:The Valley of the Fire Drinker} → kill {boss:Abberath, the Cloven One} (aim for ~1.6k life) → {tp:Portal} → hand in quest
+{wp:Waypoint} back to Act 7 {zone:The Northern Forest} → {zone:The Dread Thicket}
+{zone:The Dread Thicket} → gather {quest:Fireflies} as you go → {zone:Den of Despair} → kill {boss:Gruthkul, Mother of Despair} (hardcore: leave her for later)
+{zone:The Dread Thicket} → finish all 7 {quest:Fireflies} {optional:+ crafting recipe} → {tp:Portal} → town
+Hand in quests → {wp:Waypoint} → {zone:The Northern Forest}
+{zone:The Northern Forest} → {zone:The Causeway} → {optional:crafting recipe +} {wp:Waypoint} → meet Alva (adds her to your hideout) → {zone:The Vaal City}
+{zone:The Vaal City} → big pit ahead? follow the ledge west, then north → {wp:Waypoint} → talk to Yeena
+{wp:Waypoint} → town → hand in quests → Pantheon: Soul of Ralakesh (less bleed damage) → {wp:Waypoint} → {zone:Aspirants' Plaza}
+Run the Labyrinth → ascend {optional:(grab the crafting recipe)}
+Vendors → {wp:Waypoint} → {zone:The Vaal City} → {zone:The Temple of Decay}
+{zone:The Temple of Decay} → {zone:The Temple of Decay Level 2} {optional:→ crafting recipe}
+{zone:The Temple of Decay Level 2} → {zone:Arakaali's Web} → kill {boss:Arakaali, Spinner of Shadows}
+
+[Act 8]
+{zone:The Sarn Ramparts} → tag {wp:Waypoint} → {zone:The Sarn Encampment}
+Vendors → {zone:The Toxic Conduits}
+{zone:The Toxic Conduits} → {zone:Doedre's Cesspool} → {zone:The Cauldron} → kill {boss:Doedre the Vile} (stay in melee range, Granite Flask up)
+{zone:Sewer Outlet} → tag {wp:Waypoint} {optional:→ crafting recipe} → {zone:The Quay}
+{zone:The Quay} → find the {quest:Ankh of Eternity} → {zone:Resurrection Site} → talk to Clarissa → kill {boss:Tolman}
+{zone:The Quay} → {zone:The Grain Gate}
+{zone:The Grain Gate} → tag {wp:Waypoint} → kill the {boss:Gemling Legionnaires} → {zone:The Imperial Fields}
+{zone:The Imperial Fields} → follow the path → tag {wp:Waypoint} → {zone:The Solaris Temple}
+{zone:The Solaris Temple} → tag {wp:Waypoint} → {zone:The Solaris Temple Level 2}
+{zone:The Solaris Temple Level 2} → enter the portal → kill {boss:Dawn, Harbinger of Solaris} {optional:→ crafting recipe}
+{tp:Portal} → town → hand in quests → {wp:Waypoint} → {zone:The Solaris Temple}
+{zone:The Solaris Temple} → {zone:The Solaris Concourse} → tag {wp:Waypoint} → {zone:The Harbour Bridge}
+{zone:The Harbour Bridge} → {zone:The Lunaris Concourse} → tag {wp:Waypoint} → {zone:The Lunaris Temple}
+{zone:The Lunaris Temple} → tag {wp:Waypoint} → {zone:The Lunaris Temple Level 2}
+{zone:The Lunaris Temple Level 2} → enter the portal → kill {boss:Dusk, Harbinger of Lunaris} {optional:→ crafting recipe} → {tp:Portal} → town
+Hand in quest → {wp:Waypoint} → {zone:The Solaris Concourse}
+{zone:The Solaris Concourse} → {zone:The Harbour Bridge} → {zone:The Sky Shrine}
+{zone:The Sky Shrine} → kill {boss:Solaris and Lunaris} (never stand still) → {zone:The Blood Aqueduct}
+Optional stop: farm {zone:The Blood Aqueduct} → try Delve
+Back to Act 8 → {zone:The Lunaris Concourse} → {zone:The Bath House} {optional:→ {trial:trial} + crafting recipe}
+{zone:The Bath House} → {zone:The High Gardens} → {zone:The Pools of Terror} → kill {boss:Yugul, Reflection of Terror} → {tp:Portal} → hand in quests
+
+[Act 9]
+Town → {zone:The Descent} → keep heading down → {zone:The Vastiri Desert}
+{zone:The Vastiri Desert} → tag {wp:Waypoint} {optional:→ crafting recipe} → find the {quest:Storm Blade}
+{tp:Portal} → town → talk to Sin, Petarus and Vanja → {wp:Waypoint} → {zone:The Vastiri Desert} → {zone:The Oasis} → kill {boss:Shakari} → {tp:Portal} → town
+{wp:Waypoint} → {zone:The Vastiri Desert} → look north for {zone:The Foothills}
+{zone:The Foothills} → tag {wp:Waypoint} → {zone:The Boiling Lake} → kill {boss:The Basilisk} → crafting recipe
+{tp:Portal} → town → {wp:Waypoint} → {zone:The Foothills} → find the {quest:Calendar of Fortune} → {zone:The Tunnel}
+{zone:The Tunnel} {optional:→ {trial:trial} + crafting recipe} → tag {wp:Waypoint} → {zone:The Quarry}
+{zone:The Quarry} → {optional:crafting recipe +} {wp:Waypoint} in the middle → north → {zone:The Refinery} → kill {boss:General Adus} → take {quest:Trarthan Powder}
+{tp:Portal} → town → hand in quests → {wp:Waypoint} → {zone:The Quarry} → west → {zone:Shrine of the Winds} → kill {boss:Garukhan, Queen of the Winds}
+{tp:Portal} → town → hand in quests → {wp:Waypoint} → {zone:The Quarry} → {zone:The Belly of the Beast}
+{zone:The Belly of the Beast} → {zone:The Rotting Core} → {zone:The Black Core}
+{zone:Shavronne's Sorrow} → kill {boss:Shavronne, Unbound} → return to {zone:The Rotting Core}
+{zone:Doedre's Despair} → kill {boss:Doedre, Darksoul} → return to {zone:The Rotting Core}
+{zone:Maligaro's Misery} → kill {boss:Maligaro, the Broken} → return to {zone:The Rotting Core} → talk to Sin
+{zone:The Black Heart} → kill {boss:The Depraved Trinity} → {tp:Portal} → town → {wp:Waypoint} → {zone:Oriath Docks}
+
+[Act 10]
+{zone:The Cathedral Rooftop} → {zone:Cathedral Apex} → rescue Bannon
+Back to {zone:The Cathedral Rooftop} → {zone:The Ravaged Square}
+{zone:The Ravaged Square} → drop a {tp:Portal} on the bridge → tag {wp:Waypoint} → town → vendors → back through the {tp:Portal}
+{zone:The Ravaged Square} → {zone:The Control Blocks} (hardcore: can skip, {boss:Vilenta} is deadly)
+{zone:The Control Blocks} → tag {wp:Waypoint} → slip through gaps in the gates with a movement skill
+{zone:Arena} → kill {boss:Vilenta} → {tp:Portal} → town
+Hand in quests → {wp:Waypoint} → {zone:The Ravaged Square} → {zone:The Ossuary}
+{zone:The Ossuary} → find the {quest:Elixir of Allure} {optional:→ {trial:trial}} → {tp:Portal} → town
+Hand in quests → {wp:Waypoint} → {zone:The Ravaged Square} → {zone:The Torched Courts}
+{zone:The Torched Courts} → {zone:The Desecrated Chambers} → tag {wp:Waypoint} {optional:→ crafting recipe} → {zone:The Sanctum of Innocence}
+Kill {boss:Avarius, Reassembled} → pick up {quest:The Staff of Purity} → {tp:Portal} → town → vendors + hand in quests
+Level 68? → Labyrinth for ascendancy → softcore: straight on to maps is fine → hardcore: farm {zone:The Blood Aqueduct} to ~70 first
+{wp:Waypoint} → {zone:The Ravaged Square} → talk to Innocence → {zone:The Canals}
+{zone:The Canals} → {zone:The Feeding Trough} {optional:→ crafting recipe} → {zone:Altar of Hunger}
+{zone:Altar of Hunger} → kill {boss:Kitava, the Insatiable} → talk to Sin → portal to Oriath
+Oriath → talk to Lani {optional:→ movement-speed crafting recipe, north-west of the city}

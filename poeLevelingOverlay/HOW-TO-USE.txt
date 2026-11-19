@@ -1,0 +1,168 @@
+PoE LEVELING OVERLAY - HOW TO USE
+=================================
+
+A small panel that floats on top of Path of Exile and shows the leveling
+steps for the act you are in, one act at a time. You cross steps off as
+you go. The route follows the guide at https://poe-leveling.com/,
+written out in short arrow form.
+
+
+1. GETTING STARTED
+------------------
+1. In Path of Exile, open Options > Graphics and set the display mode to
+   "Windowed Fullscreen". The panel cannot draw over plain "Fullscreen".
+2. Double-click PoeLevelingOverlay.exe. Nothing needs to be installed.
+3. The first time, a one-minute tour walks you through the panel.
+   You can replay it later from the tray icon (see section 6).
+
+To close the overlay: right-click its icon next to the Windows clock
+and choose Exit.
+
+
+2. READING THE PANEL
+--------------------
+Top line         The act you are in and which step you are on.
+Highlighted line The step to do now.
+Grey, crossed    Steps you have already done.
+Lines below      What comes next.
+
+Colours:
+  gold          a zone / area name
+  red           a boss
+  green         a quest item or quest name
+  light blue    Waypoint
+  violet        Town Portal
+  purple        a Labyrinth trial
+  italics       optional - skip it if you are in a hurry
+
+Mouse clicks pass straight through the panel to the game. The only
+clickable part is the small cog in its top-right corner.
+
+
+3. HOTKEYS
+----------
+These are the keys you get out of the box. All of them can be changed
+(section 5).
+
+  Cross off the step, go to the next    +   (numpad + or the =/+ key)
+  Go back one step                      -   (numpad - or the - key)
+  Unlock / lock the panel for moving    Ctrl+Alt+M
+  Make the panel stronger               Ctrl+Alt+Up
+  Make the panel fainter                Ctrl+Alt+Down
+  Next act                              Ctrl+Alt+Right
+  Previous act                          Ctrl+Alt+Left
+  Hide / show the panel                 Ctrl+Alt+H
+
+Good to know:
+- Crossing off the last step of an act moves you to the next act
+  automatically.
+- Pressing "back" on the first step of an act takes you to the last
+  step of the act before it.
+- + and - only respond while Path of Exile is the active window, so
+  typing in other programs never moves the guide.
+- + and - still reach the game. If you type a "-" in game chat, the
+  guide also steps back one line. Rebind the key if that bothers you.
+
+
+4. MOVING THE PANEL
+-------------------
+1. Press Ctrl+Alt+M. The panel gets a blue border.
+2. Drag it with the mouse to where you want it.
+3. Press Ctrl+Alt+M again to lock it. Clicks pass through again.
+
+Lost it off-screen? Tray icon > Reset position.
+
+
+5. SETTINGS (THE COG)
+---------------------
+Click the cog in the panel's top-right corner, or double-click the tray
+icon. Every change shows on the panel immediately and is remembered.
+
+Look
+  Font          Any font installed on your PC.
+  Text size     Bigger or smaller text.
+  Panel width   How wide the panel is. Its height follows the text.
+  Rows shown    How many steps are visible at once.
+
+Hotkeys
+  Click a box, then press the key or combination you want.
+  Esc cancels. Delete empties the box.
+  Each action has two boxes, so it can have two keys.
+  A key can only do one thing: giving it to a new action takes it away
+  from the old one.
+  "Reset hotkeys" brings back the keys listed in section 3.
+
+Tip: keys used with Ctrl or Alt are kept from the game. Keys on their
+own (like + or F8) are also passed on to the game.
+
+
+6. THE TRAY ICON
+----------------
+Right-click the round icon next to the Windows clock:
+
+  Act                    Jump to any act. Shows how far you are in each.
+  Opacity                Pick how see-through the panel is.
+  Move overlay           Same as Ctrl+Alt+M.
+  Hide overlay           Same as Ctrl+Alt+H.
+  Reset position         Puts the panel back in the top-left corner.
+  Restart current act    Un-crosses every step of the current act.
+  Reset all progress     For a new character: clears everything and
+                         returns to Act 1.
+  Settings               Same as clicking the cog.
+  Show the quick tour    Replays the first-run tour. It uses demo steps
+                         and does not touch your progress.
+  Advanced settings      Opens config.ini (see section 7).
+  Exit                   Closes the overlay.
+
+
+7. FILES IN THIS FOLDER
+-----------------------
+PoeLevelingOverlay.exe  The program. This is the only file it needs.
+config.ini              Your settings. Created on first start.
+state.ini               Your progress and where the panel sits.
+guide.txt               The step text, one step per line. Optional: if
+                        this file is here it is used instead of the copy
+                        built into the program, so you can reword steps
+                        or add your own. Restart the overlay afterwards.
+
+config.ini has a few extra settings the cog does not show, such as how
+dark the panel background is, how many crossed-off steps stay visible,
+and whether the panel hides itself when the game is not the active
+window. Close the overlay before editing the file by hand.
+
+To move the overlay to another PC or folder, copy the exe together
+with config.ini and state.ini.
+
+
+8. IF SOMETHING IS NOT WORKING
+------------------------------
+The panel does not show over the game
+  Set the game to "Windowed Fullscreen" (Options > Graphics).
+  Check it is not hidden: press Ctrl+Alt+H, or untick "Hide overlay"
+  in the tray menu.
+
++ and - do nothing
+  They only work while Path of Exile is the active window. Click into
+  the game and try again. To make them work everywhere, set
+  HotkeysOnlyInGame=0 in config.ini.
+
+No hotkey works while the game is in front, but they work elsewhere
+  This happens when the game runs as administrator and the overlay
+  does not. Right-click PoeLevelingOverlay.exe > Run as administrator.
+
+"The overlay is already running"
+  Only one copy can run. Look for its icon next to the clock (it may
+  be behind the small arrow).
+
+A hotkey clashes with something else
+  Change it from the cog (section 5).
+
+The text is too small, too big or the panel is in the way
+  Cog > Text size, Panel width, Rows shown. Fade it with Ctrl+Alt+Down.
+
+
+WHAT IT DOES AND DOES NOT DO
+----------------------------
+The overlay only draws a panel on your screen and listens for its own
+hotkeys. It does not read the game's memory or files, and it never
+sends key presses or clicks to the game.
