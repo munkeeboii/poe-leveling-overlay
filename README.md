@@ -12,6 +12,7 @@ A tiny always-on-top panel for **Path of Exile** that shows the leveling steps f
 - **One key to cross off, one to go back** – `+` and `-` by default.
 - **Stays out of the way** – mouse clicks pass straight through to the game, and the panel never takes keyboard focus.
 - **Short, arrow-style steps** – `zone → what to do → where next`, with zones, bosses, quest items, waypoints and trials each in their own colour.
+- **Every passive point quest included** – all 22 quests that award passive skill points (24 points with all bandits killed) are in the route and marked `+1 passive point`, along with the Labyrinth trials.
 - **Yours to adjust** – move it, fade it, and change the font, text size, width, rows shown and every hotkey from the cog on the panel. Changes apply instantly.
 - **First-run tour** – a one-minute walkthrough that points at each part of the panel.
 - **Small and portable** – a single ~90 KB exe. Nothing to install; progress and settings are saved next to it.
@@ -67,5 +68,5 @@ The overlay is free. If it saved you some time on league start and you'd like to
 
 ## Credits
 
-- The route follows the leveling guide at [poe-leveling.com](https://poe-leveling.com/); the step text here is rewritten in short arrow form.
+- The route was put together from community leveling routes, mainly [exile-leveling](https://github.com/HeartofPhos/exile-leveling) and PoE Vault's [quick reference leveling guide](https://www.poe-vault.com/guides/quick-reference-leveling-guide-for-path-of-exile), cross-checked against each other and written out in our own short arrow form.
 - This is a fan-made tool and is not affiliated with or endorsed by Grinding Gear Games.

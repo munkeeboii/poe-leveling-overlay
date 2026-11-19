@@ -3,8 +3,9 @@ PoE LEVELING OVERLAY - HOW TO USE
 
 A small panel that floats on top of Path of Exile and shows the leveling
 steps for the act you are in, one act at a time. You cross steps off as
-you go. The route follows the guide at https://poe-leveling.com/,
-written out in short arrow form.
+you go. The route is put together from community leveling routes and
+written in short arrow form. Every quest that awards a passive skill
+point is included and marked "+1 passive point".
 
 
 1. GETTING STARTED
