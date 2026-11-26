@@ -6,7 +6,7 @@ using System.Text;
 
 namespace PoeLevelingOverlay
 {
-    enum Seg { Plain, Zone, Boss, Quest, Waypoint, Portal, Trial }
+    enum Seg { Plain, Zone, Boss, Npc, Quest, Waypoint, Portal, Trial }
 
     /// <summary>A stretch of step text that shares one colour.</summary>
     class Run
@@ -139,6 +139,7 @@ namespace PoeLevelingOverlay
             {
                 case "zone": kind = Seg.Zone; return true;
                 case "boss": kind = Seg.Boss; return true;
+                case "npc": kind = Seg.Npc; return true;
                 case "quest":
                 case "quest-title": kind = Seg.Quest; return true;
                 case "wp": kind = Seg.Waypoint; return true;

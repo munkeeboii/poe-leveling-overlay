@@ -880,6 +880,7 @@ namespace PoeLevelingOverlay
             {
                 case Seg.Zone: return ColGold;
                 case Seg.Boss: return Color.FromArgb(255, 122, 92);
+                case Seg.Npc: return Color.FromArgb(255, 150, 208);
                 case Seg.Quest: return Color.FromArgb(124, 219, 124);
                 case Seg.Waypoint: return Color.FromArgb(111, 195, 255);
                 case Seg.Portal: return Color.FromArgb(150, 162, 255);

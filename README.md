@@ -11,7 +11,7 @@ A tiny always-on-top panel for **Path of Exile** that shows the leveling steps f
 - **One act at a time** – only the steps for your current act, 7 lines by default, moving to the next act automatically when you finish one.
 - **One key to cross off, one to go back** – `+` and `-` by default.
 - **Stays out of the way** – mouse clicks pass straight through to the game, and the panel never takes keyboard focus.
-- **Short, arrow-style steps** – `zone → what to do → where next`, with zones, bosses, quest items, waypoints and trials each in their own colour.
+- **Short, arrow-style steps** – `zone → what to do → where next`, with zones, bosses, people to talk to, quest items, waypoints and trials each in their own colour.
 - **Every passive point quest included** – all 22 quests that award passive skill points (24 points with all bandits killed) are in the route and marked `+1 passive point`, along with the Labyrinth trials.
 - **Yours to adjust** – move it, fade it, and change the font, text size, width, rows shown and every hotkey from the cog on the panel. Changes apply instantly.
 - **First-run tour** – a one-minute walkthrough that points at each part of the panel.

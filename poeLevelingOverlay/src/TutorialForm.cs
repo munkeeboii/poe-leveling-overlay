@@ -166,7 +166,7 @@ namespace PoeLevelingOverlay
                 cfg.Describe(OverlayAction.PrevAct) + "  (previous)"));
 
             Page current = new Page("The step to do now", Part.Current,
-                "The highlighted line is what to do right now. Places, bosses, quest items and waypoints each have their own colour.\n\n" +
+                "The highlighted line is what to do right now. Places, bosses, people to talk to, quest items and waypoints each have their own colour.\n\n" +
                 "When you have done it, cross it off with:\n" + next + "\n\n" +
                 "Try it now.");
             current.Try = new OverlayAction[] { OverlayAction.Next };

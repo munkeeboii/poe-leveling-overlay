@@ -30,6 +30,7 @@ Lines below      What comes next.
 Colours:
   gold          a zone / area name
   red           a boss
+  pink          a person to talk to (quest giver, vendor)
   green         a quest item or quest name
   light blue    Waypoint
   violet        Town Portal

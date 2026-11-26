@@ -3,150 +3,151 @@
 # reference guide), cross-checked against each other. The wording is our own.
 # Every quest that awards a passive skill point is included and marked "+1 passive point".
 # One step per line. A line like [Act 3] starts a new act. Lines starting with # are ignored.
-# Colour markup: {zone:..} {boss:..} {quest:..} {wp:..} {tp:..} {trial:..} {optional:..}
+# Colour markup: {zone:..} {boss:..} {npc:..} {quest:..} {wp:..} {tp:..} {trial:..} {optional:..}
 
 [Act 1]
-{zone:The Twilight Strand} → kill {boss:Hillock} → town → Tarkleigh: gem reward
+{zone:The Twilight Strand} → kill {boss:Hillock} → town → {npc:Tarkleigh}: gem reward
 {zone:The Coast} → run to the end → tag {wp:Waypoint} → {zone:The Mud Flats}
 {zone:The Mud Flats} → 3 {quest:Glyphs} from the rhoa nests (streams link the nests) → glyph wall → {zone:The Submerged Passage} → tag {wp:Waypoint}
 {wp:Waypoint} → {zone:The Coast} → {zone:The Tidal Island} → usually west → kill {boss:Hailrake} → {quest:Medicine Chest} → logout
 Town → hand in both quests (take the Quicksilver Flask) → {wp:Waypoint} → {zone:The Submerged Passage}
 Find the bridge → go right of it → {zone:The Flooded Depths} → kill {boss:The Dweller of the Deep} (big empty room, far side from the entrance)
-Boat back → {zone:The Submerged Passage} → {zone:The Ledge} → {zone:The Climb} → {zone:The Lower Prison} → tag {wp:Waypoint}
-{wp:Waypoint} → town → Tarkleigh: {quest:+1 passive point} (The Dweller of the Deep) → {wp:Waypoint} → {zone:The Lower Prison}
+Boat back → {zone:The Submerged Passage} → {zone:The Ledge} → tag {wp:Waypoint} → {zone:The Climb} → tag {wp:Waypoint} → {zone:The Lower Prison} → tag {wp:Waypoint}
+{wp:Waypoint} → town → {npc:Tarkleigh}: {quest:+1 passive point} (The Dweller of the Deep) → {wp:Waypoint} → {zone:The Lower Prison}
 {zone:The Lower Prison} → {trial:trial} (usually north-east) → {zone:The Upper Prison} → kill {boss:Brutus} (level 8) → logout → gem reward
-{wp:Waypoint} → {zone:Prisoner's Gate} → {zone:The Ship Graveyard} → tag {wp:Waypoint} → find {zone:The Ship Graveyard Cave}
+{wp:Waypoint} → {zone:Prisoner's Gate} (unlocked by killing Brutus) → {zone:The Ship Graveyard} → tag {wp:Waypoint} → find {zone:The Ship Graveyard Cave}
 {zone:The Ship Graveyard Cave} → take the {quest:Allflame} → back outside → kill {boss:Captain Fairgraves}
-{zone:The Cavern of Wrath} → tag {wp:Waypoint} → town → Bestel: {quest:+1 passive point} (The Marooned Mariner) → Nessa: gem reward
+{zone:The Cavern of Wrath} → tag {wp:Waypoint} → town → {npc:Bestel}: {quest:+1 passive point} (The Marooned Mariner) → {npc:Nessa}: gem reward
 {wp:Waypoint} → {zone:The Cavern of Wrath} → follow the water → {zone:The Cavern of Anger} → follow the water → kill {boss:Merveil} (level 12) → Act 2
 
 [Act 2]
-{zone:The Southern Forest} → follow the road → town
+{zone:The Southern Forest} → follow the road → tag {wp:Waypoint} → town
 Town → east exit → {zone:The Old Fields} → north-east → {zone:The Crossroads} → tag {wp:Waypoint}
 {optional:Need a second Quicksilver Flask? {zone:The Den} (off The Old Fields) → kill {boss:The Great White Beast} → logout → flask reward}
-{zone:The Crossroads} → north-west → {zone:The Chamber of Sins Level 1} → {zone:Level 2} (same direction the {wp:Waypoint} faces)
+{zone:The Crossroads} → north-west → {zone:The Chamber of Sins Level 1} → tag {wp:Waypoint} → {zone:Level 2} (same direction the {wp:Waypoint} faces)
 {zone:The Chamber of Sins Level 2} → {trial:trial} → long hallway → kill {boss:Fidelitas} → take the {quest:Baleful Gem} → logout → gem reward
-{wp:Waypoint} → {zone:The Crossroads} → south-east → {zone:The Fellshrine Ruins} → follow the road → {zone:The Crypt Level 1} → {trial:trial}
-{zone:The Crypt Level 2} → altar → take the {quest:Golden Hand} → logout → Yeena: {quest:+1 passive point} (Through Sacred Ground)
+{wp:Waypoint} → {zone:The Crossroads} → south-east → {zone:The Fellshrine Ruins} → follow the road → {zone:The Crypt Level 1} → tag {wp:Waypoint} → {trial:trial}
+{zone:The Crypt Level 2} → altar → take the {quest:Golden Hand} → logout → {npc:Yeena}: {quest:+1 passive point} (Through Sacred Ground)
 Town → west exit → {zone:The Riverways} → follow the road → tag {wp:Waypoint} → {zone:The Western Forest} → tag {wp:Waypoint}
 {zone:The Weaver's Chambers} (side of the road opposite the {wp:Waypoint}) → kill {boss:The Weaver} → {quest:Maligaro's Spike} → logout → gem reward
-{wp:Waypoint} → {zone:The Crossroads} → north-east → {zone:The Broken Bridge} → follow the road → kill {boss:Kraityn} → logout
-{wp:Waypoint} → {zone:The Riverways} → trail between the 2 pillars by the {wp:Waypoint} → {zone:The Wetlands} → kill {boss:Oak} → tag {wp:Waypoint}
+{wp:Waypoint} → {zone:The Crossroads} → north-east → {zone:The Broken Bridge} → tag {wp:Waypoint} → follow the road → kill {boss:Kraityn} → logout
+{wp:Waypoint} → {zone:The Riverways} → side path between the 2 pillars near the {wp:Waypoint} → {zone:The Wetlands} → kill {boss:Oak} → tag {wp:Waypoint}
 {wp:Waypoint} → {zone:The Western Forest} → kill {boss:Alira} (camp off the road, follow the torch) → all three bandits dead = passive point
 Follow the road south-west → kill {boss:Captain Arteri} → {quest:Thaumetic Emblem} → open the Thaumetic Seal → logout
 Town → hand in Deal with the Bandits: {quest:+1 passive point} + The Apex (helping a bandit gives their bonus instead)
 {wp:Waypoint} to Act 1 town → {quest:+1 passive point} (The Way Forward) → {wp:Waypoint} → {zone:The Wetlands}
-{zone:The Wetlands} → poison the tree roots → {zone:The Vaal Ruins} → break the seal → {zone:The Northern Forest} → {zone:The Caverns} → tag {wp:Waypoint}
+{zone:The Wetlands} → poison the tree roots → {zone:The Vaal Ruins} → break the seal → {zone:The Northern Forest} → tag {wp:Waypoint} → {zone:The Caverns} → tag {wp:Waypoint}
 {zone:The Ancient Pyramid} → climb (the way up is diagonally across each floor) → kill {boss:Vaal Oversoul} (level 20-22) → Act 3
 
 [Act 3]
-{zone:The City of Sarn} → rescue Clarissa → talk to her → follow the water's edge → town
+{zone:The City of Sarn} → rescue {npc:Clarissa} → talk to her → follow the water's edge → tag {wp:Waypoint} → town
 Town → {zone:The Slums} → north → {zone:The Crematorium} → tag {wp:Waypoint} → {trial:trial}
-{zone:The Crematorium} → kill {boss:Piety} → take {quest:Tolman's Bracelet} → logout → Clarissa: {quest:Sewer Keys} + reward
-{zone:The Slums} → sewer grate → {zone:The Sewers} → 3 {quest:Platinum Busts} (1 before the {wp:Waypoint}, 2 after) → {zone:The Marketplace} → tag {wp:Waypoint}
-{zone:The Catacombs} (close to the {wp:Waypoint}) → {trial:trial} → logout → Hargan: {quest:+1 passive point} (Victario's Secrets)
+{zone:The Crematorium} → kill {boss:Piety} → take {quest:Tolman's Bracelet} → logout → {npc:Clarissa}: {quest:Sewer Keys} + reward
+{zone:The Slums} → sewer grate → {zone:The Sewers} → 1 {quest:Platinum Bust} → tag {wp:Waypoint} → 2 more {quest:Busts} → {zone:The Marketplace} → tag {wp:Waypoint}
+{zone:The Catacombs} (close to the {wp:Waypoint}) → {trial:trial} → logout → {npc:Hargan}: {quest:+1 passive point} (Victario's Secrets)
 {wp:Waypoint} → {zone:The Marketplace} → {zone:The Battlefront} → tag {wp:Waypoint} → take the {quest:Ribbon Spool} from the chest by the cart
-{zone:The Docks} (north-west of the {wp:Waypoint}) → take the {quest:Thaumetic Sulphite} → logout
-{wp:Waypoint} → {zone:The Battlefront} → north-east → {zone:The Solaris Temple Level 1} → {zone:Level 2} → Lady Dialla: hand in both → {quest:Infernal Talc}
+{zone:The Docks} (north-west of the Battlefront {wp:Waypoint}) → tag {wp:Waypoint} → take the {quest:Thaumetic Sulphite} → logout
+{wp:Waypoint} → {zone:The Battlefront} → north-east → {zone:The Solaris Temple Level 1} → tag {wp:Waypoint} → {zone:Level 2} → tag {wp:Waypoint} → {npc:Lady Dialla}: hand in both → {quest:Infernal Talc}
 {wp:Waypoint} → {zone:The Sewers} → burn the {quest:Undying Blockage} → {zone:The Ebony Barracks} → tag {wp:Waypoint}
-North-west → kill {boss:General Gravicius} → {zone:The Lunaris Temple Level 1} → {zone:Level 2}
+North-west → kill {boss:General Gravicius} → {zone:The Lunaris Temple Level 1} → tag {wp:Waypoint} → {zone:Level 2}
 {zone:The Lunaris Temple Level 2} → take stairs that go up → at the carts go the 1-cart way → kill {boss:Piety} → {quest:Tower Key} → logout
-Town → Grigor: {quest:+1 passive point} (Piety's Pets) → Maramoa: gem reward
+Town → {npc:Grigor}: {quest:+1 passive point} (Piety's Pets) → {npc:Maramoa}: gem reward
 {wp:Waypoint} → {zone:The Ebony Barracks} → north-east → {zone:The Imperial Gardens} → follow the road → tag {wp:Waypoint} → {trial:trial} (usually north)
-{optional:{zone:The Library} (north-west) → Loose Candle → {zone:The Archives} → 4 {quest:Golden Pages} → Siosa then sells extra skill gems}
-{zone:The Imperial Gardens} → {zone:The Sceptre of God} → {zone:The Upper Sceptre of God} (stairs are in a corner) → kill {boss:Dominus} → Act 4
+{optional:{zone:The Library} (north-west) → tag {wp:Waypoint} → Loose Candle → {zone:The Archives} → 4 {quest:Golden Pages} → {npc:Siosa} then sells extra skill gems}
+{zone:The Imperial Gardens} → {zone:The Sceptre of God} → tag {wp:Waypoint} → {zone:The Upper Sceptre of God} (stairs are in a corner) → kill {boss:Dominus} → Act 4
 
 [Act 4]
-{zone:The Aqueduct} → town → {zone:The Dried Lake} → kill {boss:Voll} → take {quest:Deshret's Banner} → logout
+{zone:The Aqueduct} → tag {wp:Waypoint} → town → {zone:The Dried Lake} → kill {boss:Voll} → take {quest:Deshret's Banner} → logout
 Town → break Deshret's Seal with the banner → gem reward → {zone:The Mines Level 1} → {zone:Level 2} → free {quest:Deshret's Spirit}
-{zone:The Crystal Veins} → tag {wp:Waypoint} → town → Tasuni: {quest:+1 passive point} (An Indomitable Spirit)
-{wp:Waypoint} → Act 3 town → {zone:Aspirants' Plaza} → run the first Labyrinth → ascend
+{zone:The Crystal Veins} → tag {wp:Waypoint} → town → {npc:Tasuni}: {quest:+1 passive point} (An Indomitable Spirit)
+{wp:Waypoint} → Act 3 town → {zone:Aspirants' Plaza} → tag {wp:Waypoint} → run the first Labyrinth → ascend
 {wp:Waypoint} → {zone:The Crystal Veins} → {zone:Daresso's Dream} → {zone:The Grand Arena} → tag {wp:Waypoint}
-{wp:Waypoint} → {zone:The Crystal Veins} → {zone:Kaom's Dream} → {zone:Kaom's Stronghold} (north-east, follow the bridges) → kill {boss:King Kaom} → {quest:The Eye of Fury} → {tp:Portal}
+{wp:Waypoint} → {zone:The Crystal Veins} → {zone:Kaom's Dream} → {zone:Kaom's Stronghold} → tag {wp:Waypoint} → north-east, follow the bridges → kill {boss:King Kaom} → {quest:The Eye of Fury} → {tp:Portal}
 {wp:Waypoint} → {zone:The Grand Arena} → kill {boss:Daresso, King of Swords} → {quest:The Eye of Desire} → logout
-{wp:Waypoint} → {zone:The Crystal Veins} → talk to Lady Dialla → {zone:The Belly of the Beast Level 1} → {zone:Level 2} → kill {boss:Piety, the Abomination}
-Talk to Piety → {zone:The Harvest} → tag {wp:Waypoint} → kill {boss:Doedre}, {boss:Maligaro} and {boss:Shavronne} → take the 3 organs
-Give the organs to Piety → {zone:The Black Core} → kill {boss:Malachai, The Nightmare} → logout
+{wp:Waypoint} → {zone:The Crystal Veins} → talk to {npc:Lady Dialla} → {zone:The Belly of the Beast Level 1} → {zone:Level 2} → kill {boss:Piety, the Abomination}
+Talk to {npc:Piety} → {zone:The Harvest} → tag {wp:Waypoint} → kill {boss:Doedre}, {boss:Maligaro} and {boss:Shavronne} → take the 3 organs
+Give the organs to {npc:Piety} → {zone:The Black Core} → kill {boss:Malachai, The Nightmare} → logout
 Town → quest rewards → {zone:The Ascent} → top → activate {quest:The Resonator} → Oriath Portal → Act 5
 
 [Act 5]
-{zone:The Slave Pens} → kill {boss:Overseer Krow} → ladder → town → Lani: ring reward
+{zone:The Slave Pens} → tag {wp:Waypoint} → kill {boss:Overseer Krow} → ladder → town → {npc:Lani}: ring reward
 {zone:The Control Blocks} → keep west → take the {quest:Miasmeter} → north-east → kill {boss:Justicar Casticus} → {quest:Eyes of Zeal}
-{zone:Oriath Square} → north-east → {zone:The Templar Courts} → {zone:The Chamber of Innocence} → tag {wp:Waypoint}
-{zone:The Chamber of Innocence} → kill {boss:High Templar Avarius}, then Innocence → logout
+{zone:Oriath Square} → tag {wp:Waypoint} → north-east → {zone:The Templar Courts} → tag {wp:Waypoint} → {zone:The Chamber of Innocence} → tag {wp:Waypoint}
+{zone:The Chamber of Innocence} → kill {boss:High Templar Avarius}, then {boss:Innocence} → logout
 Town → hand in quests → {quest:+1 passive point} (In Service to Science, for the Miasmeter)
 {wp:Waypoint} → {zone:The Chamber of Innocence} → {zone:The Torched Courts} → {zone:The Ruined Square} → tag {wp:Waypoint} (north-west)
 {zone:The Ossuary} → take the {quest:Sign of Purity} → logout
-{wp:Waypoint} → {zone:The Ruined Square} → south-west to the plaza, then south → {zone:The Reliquary} → 3 {quest:Kitava's Torments} (check the corners) → logout
+{wp:Waypoint} → {zone:The Ruined Square} → south-west to the plaza, then south → {zone:The Reliquary} → tag {wp:Waypoint} → 3 {quest:Kitava's Torments} (check the corners) → logout
 Town → hand in → {quest:+1 passive point} (Kitava's Torments)
-Stack resistances (this fight costs you 30% for good) → {wp:Waypoint} → {zone:The Ruined Square} → south-west → {zone:The Cathedral Rooftop} → kill {boss:Kitava} → sail to Act 6
+Stack resistances (this fight costs you 30% for good) → {wp:Waypoint} → {zone:The Ruined Square} → south-west → {zone:The Cathedral Rooftop} → tag {wp:Waypoint} → kill {boss:Kitava} → sail to Act 6
 
 [Act 6]
-Town → {zone:The Twilight Strand} → kill everything → logout → Lilly Roth now sells every skill gem
-{zone:The Coast} → {zone:The Mud Flats} → kill {boss:The Dishonoured Queen} (north-east corner, by a house) → {quest:Eye of Conquest}
+Town → {zone:The Twilight Strand} → kill everything → logout → {npc:Lilly Roth} now sells every skill gem
+{zone:The Coast} → tag {wp:Waypoint} → {zone:The Mud Flats} → kill {boss:The Dishonoured Queen} (north-east corner, by a house) → {quest:Eye of Conquest}
 {zone:The Karui Fortress} → north-east → {zone:Tukohama's Keep} → kill {boss:Tukohama, Karui God of War}
-{zone:The Ridge} (north) → {zone:The Lower Prison} → {trial:trial} → {zone:Shavronne's Tower}
+{zone:The Ridge} (north) → tag {wp:Waypoint} → {zone:The Lower Prison} → tag {wp:Waypoint} → {trial:trial} → {zone:Shavronne's Tower}
 {zone:Shavronne's Tower} → climb to the roof → kill {boss:Shavronne} + {boss:Brutus} → Warden's Chambers → {zone:Prisoner's Gate} → tag {wp:Waypoint}
 {zone:The Valley of the Fire Drinker} (down the ledge by the road) → kill {boss:Abberath, the Cloven One} → {tp:Portal}
-Town → Tarkleigh: {quest:+1 passive point} (The Father of War) → Bestel: {quest:+1 passive point} (The Cloven One)
-{wp:Waypoint} → {zone:Prisoner's Gate} → away from the valley → {zone:The Western Forest} → follow the road → {zone:The Riverways} → tag {wp:Waypoint}
-Trail between the 2 pillars by the {wp:Waypoint} → {zone:The Wetlands} → north-west → {zone:The Spawning Ground} → kill {boss:Ryslatha, the Puppet Mistress} → logout
-Town → Tarkleigh: {quest:+1 passive point} (The Puppet Mistress)
-{wp:Waypoint} → {zone:The Riverways} → road to its end, then south-east → {zone:The Southern Forest} → {zone:The Cavern of Anger} → take {quest:The Black Flag}
-{zone:The Beacon} → follow the shore → escort both pillars into the glowing circles → flip the switch → light the beacon
-Weylam Roth → sail → {zone:The Brine King's Reef} → hug the left wall → kill {boss:The Brine King}
-Talk to Sin → pick your Pantheon powers → Weylam → sail to Act 7
+Town → {npc:Tarkleigh}: {quest:+1 passive point} (The Father of War) → {npc:Bestel}: {quest:+1 passive point} (The Cloven One)
+{wp:Waypoint} → {zone:Prisoner's Gate} → away from the valley → {zone:The Western Forest} → follow the road → tag {wp:Waypoint} → {zone:The Riverways}
+{zone:The Riverways} → follow the road → tag {wp:Waypoint} → side path between the 2 pillars near it → {zone:The Wetlands} (usually north) → north-west → {zone:The Spawning Ground} → kill {boss:Ryslatha, the Puppet Mistress} → logout
+Town → {npc:Tarkleigh}: {quest:+1 passive point} (The Puppet Mistress)
+{wp:Waypoint} → {zone:The Riverways} → road to its end, then south-east → {zone:The Southern Forest} → tag {wp:Waypoint} → {zone:The Cavern of Anger} → take {quest:The Black Flag} → Passage
+{zone:The Beacon} → tag {wp:Waypoint} → follow the shore → escort both pillars into the glowing circles → flip the switch → light the beacon
+{npc:Weylam Roth} → sail → {zone:The Brine King's Reef} → tag {wp:Waypoint} → hug the left wall → kill {boss:The Brine King}
+Talk to {npc:Sin} → pick your Pantheon powers → {npc:Weylam} → sail to Act 7
 
 [Act 7]
-{zone:The Broken Bridge} → follow the road {optional:→ {quest:Silver Locket} by the broken waypoint (flask reward)} → {zone:The Crossroads} → tag {wp:Waypoint}
-South-east → {zone:The Fellshrine Ruins} → follow the road → {zone:The Crypt} → {trial:trial} → sarcophagus down → take {quest:Maligaro's Map} → logout
+{zone:The Broken Bridge} → follow the road {optional:→ {quest:Silver Locket} by the broken waypoint (flask reward)} → {zone:The Crossroads} → follow the road → tag {wp:Waypoint}
+South-east → {zone:The Fellshrine Ruins} → follow the road → {zone:The Crypt} → tag {wp:Waypoint} → {trial:trial} → sarcophagus down → take {quest:Maligaro's Map} → logout
 {wp:Waypoint} → {zone:The Crossroads} → north-west → {zone:The Chamber of Sins Level 1} → tag {wp:Waypoint} → put the {quest:Map} in the map device
 {zone:Maligaro's Sanctum} → follow the edges, bridges sit in the corners → kill {boss:Maligaro, the Artist} → {quest:Black Venom} → logout → town rewards
-{wp:Waypoint} → {zone:The Chamber of Sins Level 1} → Silk: {quest:Obsidian Key} → {zone:Level 2} → {trial:trial} → secret passage → {zone:The Den}
-{zone:The Den} → {zone:The Ashen Fields} → south-west → {zone:The Fortress Encampment} → kill {boss:Greust, Lord of the Forest}
-{zone:The Northern Forest} → tag {wp:Waypoint} → {zone:The Causeway} → {quest:Kishara's Star} from the lockbox by the exit → {zone:The Vaal City} → tag {wp:Waypoint} (centre, among dead ends)
+{wp:Waypoint} → {zone:The Chamber of Sins Level 1} → {npc:Silk}: {quest:Obsidian Key} → {zone:Level 2} → {trial:trial} → secret passage → {zone:The Den}
+{zone:The Den} → tag {wp:Waypoint} → {zone:The Ashen Fields} → tag {wp:Waypoint} → south-west → {zone:The Fortress Encampment} → kill {boss:Greust, Lord of the Forest}
+{zone:The Northern Forest} → tag {wp:Waypoint} → {zone:The Causeway} → tag {wp:Waypoint} → {quest:Kishara's Star} from the lockbox by the exit → {zone:The Vaal City} → tag {wp:Waypoint} (centre, among dead ends)
 {wp:Waypoint} → {zone:The Northern Forest} → {zone:The Dread Thicket} → collect 7 {quest:Fireflies} → {zone:Den of Despair} → kill {boss:Gruthkul, Mother of Despair} → {tp:Portal}
-Town → Eramir: {quest:+2 passive points} (The Master of a Million Faces, Queen of Despair) → Weylam: {quest:+1 passive point} (Kishara's Star)
+Town → {npc:Eramir}: {quest:+2 passive points} (The Master of a Million Faces, Queen of Despair) → {npc:Weylam}: {quest:+1 passive point} (Kishara's Star)
 {wp:Waypoint} → {zone:Aspirants' Plaza} → run the second Labyrinth → ascend
-{wp:Waypoint} → {zone:The Vaal City} → Yeena: hand in the Fireflies → {zone:The Temple of Decay Level 1} → {zone:Level 2}
+{wp:Waypoint} → {zone:The Vaal City} → {npc:Yeena}: hand in the Fireflies → {zone:The Temple of Decay Level 1} → {zone:Level 2}
 {zone:Arakaali's Web} → kill {boss:Arakaali, Spinner of Shadows} → Act 8
 
 [Act 8]
-{zone:The Sarn Ramparts} → town → west → {zone:The Toxic Conduits} → {zone:Doedre's Cesspool} → follow the black paint splashes → {zone:The Cauldron} → kill {boss:Doedre the Vile}
+{zone:The Sarn Ramparts} → tag {wp:Waypoint} → through the ramparts → up the stairs → {zone:The Sarn Encampment} (town)
+{zone:The Sarn Encampment} → west side of town → {zone:The Toxic Conduits} → {zone:Doedre's Cesspool} → follow the black paint splashes → {zone:The Cauldron} → kill {boss:Doedre the Vile}
 Sewer Outlet → tag {wp:Waypoint} → north-east → {zone:The Quay} → {quest:Ankh of Eternity} from the sealed casket (look for a long bridge)
-{zone:Resurrection Site} (south-east) → talk to Clarissa → kill {boss:Tolman}
-{zone:The Grain Gate} → follow the dead guards by the doorways → kill the {boss:Gemling Legionnaires}
-{zone:The Imperial Fields} → follow the road → tag {wp:Waypoint} → {wp:Waypoint} to town
-Town → Clarissa: {quest:+1 passive point} (Love is Dead) → Maramoa: {quest:+1 passive point} (The Gemling Legion)
+{zone:Resurrection Site} (south-east) → talk to {npc:Clarissa} → kill {boss:Tolman}
+{zone:The Grain Gate} → tag {wp:Waypoint} → follow the dead guards by the doorways → kill the {boss:Gemling Legionnaires}
+{zone:The Imperial Fields} → follow the road → tag {wp:Waypoint} → {wp:Waypoint} to {zone:The Sarn Encampment}
+Town → {npc:Clarissa}: {quest:+1 passive point} (Love is Dead) → {npc:Maramoa}: {quest:+1 passive point} (The Gemling Legion)
 {wp:Waypoint} → {zone:The Imperial Fields} → north-west → {zone:The Solaris Temple Level 1} → tag {wp:Waypoint} → {zone:Level 2} → kill {boss:Dawn} → {quest:Sun Orb} → logout
-{wp:Waypoint} → {zone:The Solaris Temple Level 1} → {zone:The Solaris Concourse} → south-west → {zone:The Harbour Bridge} → {zone:The Lunaris Concourse} → tag {wp:Waypoint}
-{zone:The Bath House} (south) → {trial:trial} (west side) → {zone:The High Gardens} → {zone:The Pools of Terror} → kill {boss:Yugul, Reflection of Terror} → {tp:Portal}
-Town → Hargan: {quest:+1 passive point} (Reflection of Terror)
-{wp:Waypoint} → {zone:The Lunaris Concourse} → north-west → {zone:The Lunaris Temple Level 1} → {zone:Level 2} (keep heading up, as in Act 3) → kill {boss:Dusk} → {quest:Moon Orb} → logout
+{wp:Waypoint} → {zone:The Solaris Temple Level 1} → {zone:The Solaris Concourse} → tag {wp:Waypoint} → south-west → {zone:The Harbour Bridge} → {zone:The Lunaris Concourse} → tag {wp:Waypoint}
+{zone:The Bath House} (south) → tag {wp:Waypoint} → {trial:trial} (west side) → {zone:The High Gardens} → {zone:The Pools of Terror} → kill {boss:Yugul, Reflection of Terror} → {tp:Portal}
+Town → {npc:Hargan}: {quest:+1 passive point} (Reflection of Terror)
+{wp:Waypoint} → {zone:The Lunaris Concourse} → north-west → {zone:The Lunaris Temple Level 1} → tag {wp:Waypoint} → {zone:Level 2} (keep heading up, as in Act 3) → kill {boss:Dusk} → {quest:Moon Orb} → logout
 {wp:Waypoint} → {zone:The Lunaris Concourse} → {zone:The Harbour Bridge} → {zone:The Sky Shrine} → Statue of the Sisters → kill {boss:Solaris and Lunaris}
-{zone:The Blood Aqueduct} (good spot to catch up: level 58-62) → town → Act 9
+{zone:The Blood Aqueduct} → tag {wp:Waypoint} (good spot to catch up: level 58-62) → town → Act 9
 
 [Act 9]
 Town → {zone:The Descent} → ride the hoists down → {zone:The Vastiri Desert} → east → tag {wp:Waypoint} → {quest:Storm Blade} from the weathered chest
 North-west → {zone:The Foothills} → tag {wp:Waypoint} → {zone:The Boiling Lake} → kill {boss:The Basilisk} (by the petrified soldiers) → {quest:Basilisk Acid} → logout
-Town → talk to Sin → Petarus and Vanja: hand in the blade → {quest:Bottled Storm}
+Town → talk to {npc:Sin} → {npc:Petarus and Vanja}: hand in the blade → {quest:Bottled Storm}
 {wp:Waypoint} → {zone:The Vastiri Desert} → north-east → {zone:The Oasis} → kill {boss:Shakari, Queen of the Sands} → logout
-Town → Irasha: {quest:+1 passive point} (Queen of the Sands)
-{wp:Waypoint} → {zone:The Foothills} → north-west → {zone:The Tunnel} → {trial:trial} → {zone:The Quarry} → tag {wp:Waypoint} (middle)
-{zone:Shrine of the Winds} → kill {boss:Garukhan, Queen of the Winds} → {quest:Sekhema Feather} → logout → Irasha: {quest:+1 passive point} (The Ruler of Highgate)
+Town → {npc:Irasha}: {quest:+1 passive point} (Queen of the Sands)
+{wp:Waypoint} → {zone:The Foothills} → north-west → {zone:The Tunnel} → {trial:trial} → tag {wp:Waypoint} → {zone:The Quarry} → tag {wp:Waypoint} (middle)
+{zone:Shrine of the Winds} → kill {boss:Garukhan, Queen of the Winds} → {quest:Sekhema Feather} → logout → {npc:Irasha}: {quest:+1 passive point} (The Ruler of Highgate)
 {wp:Waypoint} → {zone:The Quarry} → {zone:The Refinery} → follow the cart tracks → kill {boss:General Adus} → {quest:Trarthan Powder} → logout
-{wp:Waypoint} → {zone:The Quarry} → talk to Sin → {zone:The Belly of the Beast} → {zone:The Rotting Core} → {zone:The Black Core} → talk to Sin
-Three portals, any order → kill {boss:Doedre}, {boss:Maligaro} and {boss:Shavronne} → Sin → {zone:The Black Heart} → kill {boss:The Depraved Trinity} → sail to Act 10
+{wp:Waypoint} → {zone:The Quarry} → talk to {npc:Sin} → {zone:The Belly of the Beast} → {zone:The Rotting Core} → {zone:The Black Core} → talk to {npc:Sin}
+Three portals, any order → kill {boss:Doedre}, {boss:Maligaro} and {boss:Shavronne} → {npc:Sin} → {zone:The Black Heart} → kill {boss:The Depraved Trinity} → sail to Act 10
 
 [Act 10]
-Town → {zone:The Cathedral Rooftop} → left → {zone:Cathedral Apex} → kill the attackers to free Bannon
+Town → {zone:The Cathedral Rooftop} → left → {zone:Cathedral Apex} → kill the attackers to free {npc:Bannon}
 Back out → right → {zone:The Ravaged Square} → south → {zone:The Control Blocks} → tag {wp:Waypoint} → kill {boss:Vilenta} → logout
-Town → Lani: {quest:+1 passive point} (Vilenta's Vengeance) → other quest rewards
+Town → {npc:Lani}: {quest:+1 passive point} (Vilenta's Vengeance) → other quest rewards
 {wp:Waypoint} → {zone:The Control Blocks} → back to {zone:The Ravaged Square} → north-east → tag {wp:Waypoint} → {zone:The Ossuary} → {trial:trial} → logout
 {wp:Waypoint} → {zone:Aspirants' Plaza} → run the third Labyrinth → ascend
 {wp:Waypoint} → {zone:The Ravaged Square} → south-east → {zone:The Torched Courts} → {zone:The Desecrated Chambers} → tag {wp:Waypoint}
-{zone:The Desecrated Chambers} → kill {boss:Avarius, Reassembled} → {quest:The Staff of Purity} → logout → Bannon → rewards
-Overcap resistances by 30% → {wp:Waypoint} → {zone:The Ravaged Square} → north-east → talk to Innocence → {zone:The Canals} → {zone:The Feeding Trough}
-Talk to Sin → {zone:Altar of Hunger} → kill {boss:Kitava, the Insatiable}
-Talk to Sin → Lani: {quest:+2 passive points} (An End to Hunger) → Lilly Roth → sail to Karui Shores
+{zone:The Desecrated Chambers} → kill {boss:Avarius, Reassembled} → {quest:The Staff of Purity} → logout → {npc:Bannon} → rewards
+Overcap resistances by 30% → {wp:Waypoint} → {zone:The Ravaged Square} → north-east → talk to {npc:Innocence} → {zone:The Canals} → {zone:The Feeding Trough}
+Talk to {npc:Sin} → {zone:Altar of Hunger} → kill {boss:Kitava, the Insatiable}
+Talk to {npc:Sin} → {npc:Lani}: {quest:+2 passive points} (An End to Hunger) → {npc:Lilly Roth} → sail to Karui Shores
 Type /passives in chat to check: 24 quest points with all bandits killed, 23 if you helped one
